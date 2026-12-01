@@ -46,4 +46,4 @@ The Python version and its modifications were developed with the assistance of a
 
 If you use this software, please cite [1]. If you use the Python version, please also cite it:
 
-Lacoste Jeanson A, Dupej J (2026). Cortical Extractor: Python version with a local web interface (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24732025
+Lacoste Jeanson A, Dupej J (2026). Extractor: Python version with a local web interface (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24732025
