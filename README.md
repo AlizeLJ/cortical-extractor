@@ -1,5 +1,7 @@
 # cortical-extractor
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24732024.svg)](https://doi.org/10.5281/zenodo.24732024)
+
 This project implements semiautomatic extraction of cortical bone from sets of CT scans. It is possible to replicate the segmentation and medial axis detection of [1] and [2] with this tool. Other steps like placing landmarks, 1D registration of extracted profiles from [1], PCA and graphing need to be performed using other tools.
 
 Additional information can be found in [doc](doc/howto/howto.pdf).
@@ -42,4 +44,6 @@ To process a batch from the command line: `.venv/bin/python -m corticalx <batch.
 
 The Python version and its modifications were developed with the assistance of an AI coding assistant (Claude, Anthropic). They were checked against the original software and on test data.
 
-If you use this software, please cite [1].
+If you use this software, please cite [1]. If you use the Python version, please also cite it:
+
+Lacoste Jeanson A, Dupej J (2026). Cortical Extractor: Python version with a local web interface (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24732025

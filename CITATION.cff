@@ -4,6 +4,16 @@ title: "Cortical Extractor: Python version with a local web interface"
 type: software
 version: 1.0.0
 license: MIT
+doi: 10.5281/zenodo.24732025
+repository-code: "https://github.com/AlizeLJ/cortical-extractor"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24732024
+    description: "Concept DOI: all versions, resolves to the latest"
+  - type: doi
+    value: 10.5281/zenodo.24732025
+    description: "Version 1.0.0"
+date-released: 2026-12-01
 authors:
   - family-names: Lacoste Jeanson
     given-names: Alizé
