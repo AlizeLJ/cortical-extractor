@@ -35,3 +35,21 @@
 [Bb]in/
 [Oo]bj/
 .vs/
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS
+.DS_Store
+._*
+
+# Data and results: never published from this repository
+*.raw
+*.points
+*.tif
+*.dcm
+out/
+qc/
+*.numbers

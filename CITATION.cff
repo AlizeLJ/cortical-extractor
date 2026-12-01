@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below and this software release."
+title: "Cortical Extractor: Python version with a local web interface"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Lacoste Jeanson
+    given-names: Alizé
+    orcid: "https://orcid.org/0000-0002-2909-9505"
+  - family-names: Dupej
+    given-names: Jan
+abstract: >-
+  Semiautomatic extraction of cortical thickness, cross-sectional areas and
+  diaphyseal curvature from CT scans of long bones. Python re-implementation of
+  CorticalExtract (Dupej et al. 2017) with a robust mode for dry bones scanned
+  several at a time, direct import of Fiji landmarks, per-value quality flags
+  and a local web interface.
+keywords:
+  - cortical thickness
+  - computed tomography
+  - long bones
+  - diaphyseal curvature
+  - biological anthropology
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Dupej
+      given-names: Jan
+    - family-names: Lacoste Jeanson
+      given-names: Alizé
+    - family-names: Pelikán
+      given-names: Josef
+    - family-names: Brůžek
+      given-names: Jaroslav
+  title: "Semiautomatic extraction of cortical thickness and diaphyseal curvature from CT scans"
+  journal: "American Journal of Physical Anthropology"
+  volume: 164
+  start: 868
+  end: 876
+  year: 2017
+  doi: 10.1002/ajpa.23315
